@@ -36,23 +36,23 @@ My goal is to start my career in **Data Engineering / Analytics Engineering**, c
 ### 🔄 E-commerce Analytics with dbt + DuckDB
 End-to-end analytics pipeline applying Analytics Engineering best practices: raw → staging → intermediate → marts, automated data quality tests, documentation and lineage with `dbt docs`.
 **Stack:** dbt · SQL · DuckDB · Git  
-[View repository]https://github.com/victoriadercole1209/dbt-ecommerce-analytics
+https://github.com/victoriadercole1209/dbt-ecommerce-analytics
 
 ### 🔎 Server Log Analysis (SQL + DuckDB)
 Analyzed JSON server logs to detect performance bottlenecks and error patterns. Built operational metrics (requests, error rate, response times) and identified critical endpoints.
 **Key finding:** 23.1% error rate (status ≥ 500), with `/api/checkout` as the most affected endpoint.  
 **Stack:** SQL · DuckDB · Python  
-[View repository]https://github.com/victoriadercole1209/analisis-logs-servidor
+https://github.com/victoriadercole1209/analisis-logs-servidor
 
 ### 📊 Argentina Ideal — Stock & Sales Analysis
 Analyzed stock distribution and sales across Argentine provinces. Queried data in BigQuery and built dashboards in Looker Studio to explore inventory and sales performance.
 **Stack:** Python · SQL · BigQuery · Looker Studio  
-[View repository]https://github.com/victoriadercole1209/argentina_ideal_infraestructura
+https://github.com/victoriadercole1209/argentina_ideal_infraestructura
 
 ### 🩺 Diabetes Classification
 Binary classification model using logistic regression, evaluated with classification metrics. Explored feature relationships with diabetes outcomes.
 **Stack:** Python · Pandas · scikit-learn  
-[View repository]https://github.com/victoriadercole1209/diabetes_classification_project_
+https://github.com/victoriadercole1209/diabetes_classification_project_
 
 ---
 
