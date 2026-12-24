@@ -1,119 +1,71 @@
 # Hi, I'm Victoria D'Ercole 👋
 
-<p align="center">
-  <b>Data Science Student | Aspiring Data Engineer & Analytics Engineer</b><br>
-  Buenos Aires, Argentina
-</p>
+**Data Science Student @ UNSAM | P&A Intern at JPMorganChase**  
+📍 Buenos Aires, Argentina
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/maria-victoria-dercole/">LinkedIn</a> •
-  <a href="mailto:victoriadercole1209@gmail.com">Email</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/maria-victoria-dercole) • [Email](mailto:tu-email@example.com)
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a Data Science student at UNSAM, interested in building reliable data pipelines and turning raw data into useful business insights.
+I'm a Data Science student at UNSAM, currently doing a part-time Finance work experience at **JPMorganChase** (LatAm & Canada P&A) through the *Step into the Future* program.
 
-I work on projects involving Python, SQL, data cleaning, ETL processes, data modeling, and business intelligence. I'm also developing my skills in analytics engineering, data quality, and workflow automation.
+I build reliable data pipelines and turn raw data into actionable business insights. My work focuses on **Python, SQL, dbt, DuckDB, BigQuery and BI tools**, with a growing interest in **analytics engineering, data quality and financial analytics**.
 
-My goal is to start my career in **Data Engineering, Analytics Engineering, or Data Analytics**, contributing to data-driven projects while continuing to grow technically and professionally.
-
-I'm particularly interested in applying data engineering and analytics to **finance, business performance, and operational decision-making**.
+My goal is to start my career in **Data Engineering / Analytics Engineering**, contributing to data-driven projects in finance, business performance and operational decision-making.
 
 ---
 
-## 🧰 Technical Skills
+## 🛠️ Tech Stack
 
-### Programming & Data Processing
-- Python
-- SQL
-- R (basic)
-
-### Data Engineering & Analytics Engineering
-- ETL / Data Pipelines
-- Data Cleaning & Transformation
-- Data Modeling
-- dbt
-- DuckDB
-- Parquet
-- API Data Extraction
-
-### Databases & Cloud
-- BigQuery
-- MySQL
-- SQLite
-- Google Cloud Platform (GCP)
-
-### Business Intelligence & Visualization
-- Looker Studio
-- Power BI (developing skills)
-
-### Tools
-- Git & GitHub
-- Docker
-- Jupyter Notebook
-- VS Code
-- Linux
-- Excel / Google Sheets
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🔄 E-commerce Analytics with dbt + DuckDB
+End-to-end analytics pipeline applying Analytics Engineering best practices: raw → staging → intermediate → marts, automated data quality tests, documentation and lineage with `dbt docs`.
+**Stack:** dbt · SQL · DuckDB · Git  
+[View repository](https://github.com/victoriadercole1209/...)
+
+### 🔎 Server Log Analysis (SQL + DuckDB)
+Analyzed JSON server logs to detect performance bottlenecks and error patterns. Built operational metrics (requests, error rate, response times) and identified critical endpoints.
+**Key finding:** 23.1% error rate (status ≥ 500), with `/api/checkout` as the most affected endpoint.  
+**Stack:** SQL · DuckDB · Python  
+[View repository](https://github.com/victoriadercole1209/...)
+
 ### 📊 Argentina Ideal — Stock & Sales Analysis
-
-**Technologies:** Python, SQL, BigQuery, Looker Studio
-
-- Analyzed stock distribution and sales across Argentine provinces.
-- Queried and organized data in BigQuery.
-- Built dashboards to explore inventory distribution and sales performance.
-
-[View repository](https://github.com/victoriadercole1209/argentina_ideal_infraestructura)
-
-### 🔄 API Data Pipeline
-
-**Technologies:** Python, APIs, Pandas, Parquet, Docker
-
-- Built a pipeline to retrieve data from an API.
-- Worked on data transformation and structured storage.
-- Explored error handling, retries, and reproducible execution.
-
-[View repository](https://github.com/victoriadercole1209/api-pipeline)
-
-### 🛒 E-commerce Analytics with dbt
-
-**Technologies:** SQL, dbt, DuckDB
-
-- Organized e-commerce data into analytical models.
-- Structured transformations into staging, intermediate, and mart layers.
-- Worked with data quality tests and analytical data modeling.
-
-[View repository](https://github.com/victoriadercole1209/dbt-ecommerce-analytics)
+Analyzed stock distribution and sales across Argentine provinces. Queried data in BigQuery and built dashboards in Looker Studio to explore inventory and sales performance.
+**Stack:** Python · SQL · BigQuery · Looker Studio  
+[View repository](https://github.com/victoriadercole1209/...)
 
 ### 🩺 Diabetes Classification
-
-**Technologies:** Python, Pandas, scikit-learn
-
-- Developed a binary classification model using logistic regression.
-- Evaluated model performance using classification metrics.
-- Explored how input features relate to diabetes classification.
-
-[View repository](ADD_YOUR_DIABETES_REPOSITORY_URL)](https://github.com/victoriadercole1209/diabetes_classification_project_)
+Binary classification model using logistic regression, evaluated with classification metrics. Explored feature relationships with diabetes outcomes.
+**Stack:** Python · Pandas · scikit-learn  
+[View repository](https://github.com/victoriadercole1209/diabetes_classification_project_)
 
 ---
 
-## 🎯 Current Learning Goals
+## 🎯 Current Focus
 
-- Improving SQL and Python for data engineering.
-- Building reliable, testable, and reproducible data pipelines.
-- Deepening my knowledge of dbt and data modeling.
-- Developing business intelligence and financial analytics projects.
+- Strengthening SQL and Python for data engineering
+- Building testable, reproducible pipelines with dbt and orchestration tools
+- Developing finance and business performance analytics projects
+- Deepening data modeling and data quality practices
 
 ---
 
 ## 📫 Contact
 
-- [LinkedIn](https://www.linkedin.com/in/maria-victoria-dercole/)
-- [Email](mailto:victoriadercole1209@gmail.com)
+- LinkedIn: [maria-victoria-dercole](https://www.linkedin.com/in/maria-victoria-dercole)
+- Email: tu-email@example.com
