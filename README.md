@@ -1,6 +1,6 @@
 # Hi, I'm Victoria D'Ercole 👋
 
-**Data Science Student @ UNSAM | Latin America & Canada Planning & Analysis Intern at JPMorganChase**  
+**Data Science Student @ UNSAM**  
 📍 Buenos Aires, Argentina
 
 [LinkedIn](https://www.linkedin.com/in/maria-victoria-dercole) • [Email](mailto:victoriadercole1209@gmail.com)
